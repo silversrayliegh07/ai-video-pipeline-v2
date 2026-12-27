@@ -1,0 +1,13 @@
+<!DOCTYPE html><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+body{background:#ffd23f}
+.card{position:absolute;left:50%;top:50%;width:900px;margin:-190px 0 0 -450px;padding:60px;border-radius:28px;background:#fffdf6;border:6px solid #14131a;box-shadow:0 34px 50px -14px #7a4a0099;text-align:center}
+.card h1{font-size:110px;line-height:1}
+.tag{position:absolute;left:50%;top:50%;margin:170px 0 0 -190px;width:380px;padding:18px;border-radius:14px;background:#ff3b30;color:#fff;font-size:44px;text-align:center}
+</style>
+<div class="card" id="card"><h1>YOUR TITLE</h1></div><div class="tag" id="tag">LABEL</div><div class="grain"></div>
+<script src="lib.js"></script>
+<script>
+function seek(t){T=t;pop('card',.4,{r:K([[0,-3],[4,1]],lin)});stamp('tag',1.2,{r:-3})}
+seek(0);document.fonts.ready.then(()=>window.ready=true)
+</script>
