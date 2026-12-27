@@ -1,0 +1,3 @@
+# caption | highlighted words | y position (optional)
+This is the first | first | 1450
+line of the video | video | 1450
